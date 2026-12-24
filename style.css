@@ -347,6 +347,7 @@ img{max-width:100%}
 @media (max-width:767px){
  #title{font-size:clamp(32px,10vw,44px)!important}
  .left-side{min-width:0!important}
+ img[src="Teaching1cropped.jpeg"]{object-position:center 20%!important}
  img[src="Teaching1cropped.jpeg"],img[src="Research1cropped.jpeg"],img[src="PPE2.jpg"],img[src="Languages1cropped.jpeg"]{height:140px!important;object-fit:cover!important}
  table{display:block;overflow-x:auto}
 }
